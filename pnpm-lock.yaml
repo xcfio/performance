@@ -27,8 +27,8 @@ importers:
         specifier: ^1.93.0
         version: 1.93.0(oxlint-tsgolint@7.0.2008)
       oxlint-plugin-eslint:
-        specifier: ^1.95.0
-        version: 1.95.0
+        specifier: ^1.96.0
+        version: 1.96.0
       oxlint-tsgolint:
         specifier: ^7.0.2008
         version: 7.0.2008
@@ -3234,8 +3234,8 @@ packages:
     resolution: {integrity: sha512-weP+BZ8MVNnlCm8c0Qdc1WSWq4Qn7I+9CJGm7Qali6g44e/PUzbjNqJX5NJ9ljlNMosfJvg1fKEGILklK9cwnw==}
     engines: {node: '>=18'}
 
-  oxlint-plugin-eslint@1.95.0:
-    resolution: {integrity: sha512-UR+CY/0LZYgDZljXZb4m+E79hsL/751jlY0pPLu4Vujnf26vSvVqmpSKDJpgaSmTf+kAyj4UZYkGsH7/8UkRXA==}
+  oxlint-plugin-eslint@1.96.0:
+    resolution: {integrity: sha512-jonf/kI04NlzJdcV01WZmXlJG0kx4TkBDqOZbonv8hdf4J+ZrY9J19f4VcCqjnkvlbteuvZzNwwBL/Lx/3OOIg==}
     engines: {node: ^20.19.0 || >=22.12.0}
 
   oxlint-tsgolint@7.0.2008:
@@ -6456,7 +6456,7 @@ snapshots:
       string-width: 7.2.0
       strip-ansi: 7.2.0
 
-  oxlint-plugin-eslint@1.95.0: {}
+  oxlint-plugin-eslint@1.96.0: {}
 
   oxlint-tsgolint@7.0.2008:
     optionalDependencies:
